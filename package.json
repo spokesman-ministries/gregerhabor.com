@@ -1,0 +1,13 @@
+{
+  "name": "greg-erhabor-site",
+  "version": "1.0.0",
+  "description": "Static portfolio site \u2014 plain HTML + Tailwind CSS",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css",
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "private": true
+}
